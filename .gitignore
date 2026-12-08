@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Generated briefings (the committed example is example-briefing.md)
+briefing-*.md
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

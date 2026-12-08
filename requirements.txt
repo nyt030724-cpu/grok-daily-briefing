@@ -1,0 +1,6 @@
+# Only `requests` is required (Grok API call + demo mode).
+# `akshare` and `tushare` are optional: they enable live market data.
+# Without them the tool falls back to the built-in sample closes.
+requests>=2.28
+akshare>=1.12
+tushare>=1.2
